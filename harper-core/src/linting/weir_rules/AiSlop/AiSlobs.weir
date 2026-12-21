@@ -1,0 +1,12 @@
+expr main <(AI slobs), slobs>
+
+let message "Did you mean `slops`? `AI slop` is low-quality AI-generated content, while a `slob` is a sloppy person."
+let description "Corrects the misspelling `AI slobs` to `AI slops`."
+let kind "Typo"
+let becomes "slops"
+let strategy "MatchCase"
+
+test "These AI slobs look crappy." "These AI slops look crappy."
+test "I keep seeing AI slobs in my search results." "I keep seeing AI slops in my search results."
+allows "The slobs left a mess."
+allows "These AI slops look crappy."

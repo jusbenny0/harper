@@ -1,0 +1,21 @@
+expr main <(AI slob), slob>
+
+let message "Did you mean `slop`? `AI slop` is low-quality AI-generated content, while a `slob` is a sloppy person."
+let description "Corrects the misspelling `AI slob` to `AI slop`."
+let kind "Typo"
+let becomes "slop"
+let strategy "MatchCase"
+
+test "Too much AI slob on youtube." "Too much AI slop on youtube."
+test "I'm tired of all this AI slob in my feed." "I'm tired of all this AI slop in my feed."
+test "He creates an AI slob flyer for every practice session." "He creates an AI slop flyer for every practice session."
+test "There is so much AI slob on the internet now." "There is so much AI slop on the internet now."
+test "Please stop posting AI slob here." "Please stop posting AI slop here."
+test "AI slob is everywhere these days." "AI slop is everywhere these days."
+test "Is this article just more AI slob?" "Is this article just more AI slop?"
+test "The ai slob keeps getting worse." "The ai slop keeps getting worse."
+allows "He is such a slob."
+allows "Too much AI slop on youtube."
+allows "The slob left dishes in the sink."
+allows "AI-generated slop is everywhere."
+allows "My roommate is a slob and AI slop annoys him."
