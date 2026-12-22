@@ -1,12 +1,17 @@
-expr main <(AI slobs), slobs>
+expr main <([(![are, be] AI slobs), (![are, be] AI-slobs), ([are, be] AI slobs NOUN), ([are, be] AI-slobs NOUN)]), slobs>
 
-let message "Did you mean `slops`? `AI slop` is low-quality AI-generated content, while a `slob` is a sloppy person."
+let message "Did you mean `AI slop`? `AI slop` is low-quality AI-generated content, while a `slob` is a sloppy person."
 let description "Corrects the misspelling `AI slobs` to `AI slops`."
 let kind "Typo"
 let becomes "slops"
 let strategy "MatchCase"
+let scope "Sentence"
 
 test "These AI slobs look crappy." "These AI slops look crappy."
 test "I keep seeing AI slobs in my search results." "I keep seeing AI slops in my search results."
+test "Those AI-slobs are everywhere." "Those AI-slops are everywhere."
+test "Honestly, AI slobs are everywhere." "Honestly, AI slops are everywhere."
 allows "The slobs left a mess."
 allows "These AI slops look crappy."
+allows "People who make AI slop are AI slobs."
+allows "Do not be AI slobs."
